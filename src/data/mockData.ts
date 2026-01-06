@@ -71,7 +71,7 @@ export const pengurus: Pengurus[] = [
 
 
 export const classStructure = {
-  className: "Class X RPL 2",
+  className: "Class 10 RPL 2",
   academicYear: "2025/2028",
   homeroom: "Nyi Lindatul Rahmi",
   schedule: "Senin - Jumat (06:40 - 3:00)",
